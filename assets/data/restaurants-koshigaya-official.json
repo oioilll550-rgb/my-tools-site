@@ -1,10 +1,10 @@
 {
   "area": "越谷市",
-  "generatedAt": "2026-11-16T02:54:26+00:00",
+  "generatedAt": "2026-12-01T03:03:28+00:00",
   "sourcePage": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/20160401.html",
   "basis": "越谷市が公開する食品関係営業施設一覧から「飲食店営業」を抽出。年度基準日時点の営業許可（届出）施設に、その後公開された月次分を加えたもの。",
   "caution": "営業許可（届出）ベースのため、一般客向け飲食店以外の給食施設・事業所内食堂等を含む場合があります。また、基準日以降の廃業が月次資料に反映されない場合があります。",
-  "count": 2557,
+  "count": 2584,
   "sources": [
     {
       "id": 0,
@@ -28,16 +28,21 @@
     },
     {
       "id": 4,
+      "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls",
+      "rows": 55
+    },
+    {
+      "id": 5,
       "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.aug.syokuhin.xls",
       "rows": 18
     },
     {
-      "id": 5,
+      "id": 6,
       "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.sep.syokuhin.xls",
       "rows": 23
     },
     {
-      "id": 6,
+      "id": 7,
       "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.oct.syokuhin.xls",
       "rows": 36
     }
@@ -252,6 +257,14 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-378df1359440b0",
+      "name": "スターバックスコーヒー越谷イオンレイクタウン ｍｏｒｉ ３階店",
+      "address": "埼玉県越谷市レイクタウン３－１－１ イオンレイクタウン ｍｏｒｉ",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-10",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-c43b8cc318ffad",
       "name": "スターバックスコーヒー越谷イオンレイクタウン ｍｏｒｉ１階店",
       "address": "埼玉県越谷市レイクタウン３－１－１ イオンレイクタウン ｍｏｒｉ１階",
@@ -417,14 +430,6 @@
       "address": "埼玉県越谷市レイクタウン３－１－１ イオンレイクタウンＭＯＲＩ３階 ３０７６区画",
       "permitType": "飲食店営業",
       "permitDate": "2023-02-27",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
-    },
-    {
-      "id": "official-378df1359440b0",
-      "name": "スターバックスコーヒー越谷イオンレイクタウンｍｏｒｉ３階店",
-      "address": "埼玉県越谷市レイクタウン３－１－１ イオンレイクタウンｍｏｒｉ",
-      "permitType": "飲食店営業",
-      "permitDate": "2020-07-20",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
@@ -740,6 +745,14 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-704ca134d13ba5",
+      "name": "果汁工房果琳 イオンレイクタウンｍｏｒｉ３階店",
+      "address": "埼玉県越谷市レイクタウン３－１－１ イオンレイクタウンｍｏｒｉ３階",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-10",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-ff30ea0c60bec3",
       "name": "柿安ミートエクスプレス イオンレイクタウンｍｏｒｉ店",
       "address": "埼玉県越谷市レイクタウン３－１－１ イオンレイクタウンｍｏｒｉ３階",
@@ -826,6 +839,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2026-09-24",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.sep.syokuhin.xls"
+    },
+    {
+      "id": "official-8987e161114fde",
+      "name": "オムライスの店卵と私 イオンレイクタウンｍｏｒｉ店",
+      "address": "埼玉県越谷市レイクタウン３－１－１ レイクタウンｍｏｒｉ １階",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-30",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-756f822dc474c2",
@@ -1300,6 +1321,14 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-672176fcea93fb",
+      "name": "羽釜ごはん 穂のか",
+      "address": "埼玉県越谷市レイクタウン４－２－２ イオンレイクタウンｋａｚｅ１階",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-06",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-c61c0c66a6b882",
       "name": "ＭＯＭＩ＆ＴＯＹ’Ｓ 越谷レイクタウンｋａｚｅ店",
       "address": "埼玉県越谷市レイクタウン４－２－２ イオンレイクタウンｋａｚｅ１階",
@@ -1442,6 +1471,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2026-02-24",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-626c5eb9612d70",
+      "name": "どうとんぼり神座 イオンレイクタウンｋａｚｅ店",
+      "address": "埼玉県越谷市レイクタウン４－２－２ レイクタウンｋａｚｅ１階 １７４区画",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-27",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-d2587671b76020",
@@ -1968,8 +2005,8 @@
       "name": "ＨＯＴＥＬ Ｈｕ",
       "address": "埼玉県越谷市七左町６－７４－１",
       "permitType": "飲食店営業",
-      "permitDate": "2020-08-31",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-31",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-5d87a0ec493261",
@@ -2024,8 +2061,8 @@
       "name": "ＢＡＲ ｆａｍｉｌｙ",
       "address": "埼玉県越谷市中町１０－３１ オレンジキャッスル東都弐号館１階１号室及び２号室",
       "permitType": "飲食店営業",
-      "permitDate": "2020-07-22",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-21",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-b3d741343bedf2",
@@ -2418,6 +2455,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2026-01-27",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-7123f6dd5818f4",
+      "name": "顎で喰らえ 北越谷店",
+      "address": "埼玉県越谷市北越谷４－２０－７",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-16",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-360a547d196954",
@@ -2912,8 +2957,8 @@
       "name": "千間台一丁目酒場",
       "address": "埼玉県越谷市千間台東１－２－２ ラ・ラせんげん台 １階",
       "permitType": "飲食店営業",
-      "permitDate": "2020-08-17",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-21",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-a4216cc808aca2",
@@ -2936,8 +2981,8 @@
       "name": "モードピュア",
       "address": "埼玉県越谷市千間台東１－４－４",
       "permitType": "飲食店営業",
-      "permitDate": "2020-01-31",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-17",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-56e1fc7a062177",
@@ -3168,8 +3213,8 @@
       "name": "クレープカフェＷＩＮＧ",
       "address": "埼玉県越谷市千間台東１－９－１２ 池澤第２ビル１階",
       "permitType": "飲食店営業",
-      "permitDate": "2020-03-26",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-13",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-ceed968c2bad9b",
@@ -3932,12 +3977,20 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-ad107af310390c",
+      "name": "マクドナルド越谷南町店",
+      "address": "埼玉県越谷市南町２－１１－８",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-21",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-7fe0733b8ba1c3",
-      "name": "サイゼリヤ 越谷南町店",
+      "name": "サイゼリヤ越谷南町店",
       "address": "埼玉県越谷市南町２－４－１６",
       "permitType": "飲食店営業",
-      "permitDate": "2020-07-29",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-21",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-df7eeb21018db3",
@@ -4314,6 +4367,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2023-11-30",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-6e39bd7019b09f",
+      "name": "おひつごはん四六時中 新越谷ヴァリエ店",
+      "address": "埼玉県越谷市南越谷１－１１－４ 新越谷ヴァリエ５階",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-29",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-9e8c1fc4e217fc",
@@ -4884,6 +4945,14 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-adf41617158ccb",
+      "name": "ＬＵＮＡＲＩＡ",
+      "address": "埼玉県越谷市南越谷１－１７－８ 森林第３ビル３０１号室",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-31",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-6b31591141ef4d",
       "name": "秋桜",
       "address": "埼玉県越谷市南越谷１－１７－８ 森林第３ビル３０２",
@@ -5420,6 +5489,14 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-a4767e32fb69e2",
+      "name": "Ｂａｒ ＰＲＯＶＡＲＥ",
+      "address": "埼玉県越谷市南越谷１－２６－１６",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-06",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-5153c368243442",
       "name": "ＭＩＡＲＥ",
       "address": "埼玉県越谷市南越谷１－２６－１６ ２階",
@@ -5954,6 +6031,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2021-11-04",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-0b219351f5a3d3",
+      "name": "いろり家 南越谷店",
+      "address": "埼玉県越谷市南越谷２－３－１９ 佐竹ビル１階",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-30",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-a047ca6a4b0acd",
@@ -7392,8 +7477,8 @@
       "name": "すし花",
       "address": "埼玉県越谷市大字下間久里３９８－４",
       "permitType": "飲食店営業",
-      "permitDate": "2020-01-17",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-03",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-f9b168be1216f6",
@@ -8536,8 +8621,8 @@
       "name": "小樽らーめん豆の木 平方店",
       "address": "埼玉県越谷市大字平方１２７３－１",
       "permitType": "飲食店営業",
-      "permitDate": "2020-02-28",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-29",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-7c526dfa084c4b",
@@ -9208,8 +9293,8 @@
       "name": "あかり",
       "address": "埼玉県越谷市大字袋山１１７９－２",
       "permitType": "飲食店営業",
-      "permitDate": "2020-07-13",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-29",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-224755ead53b66",
@@ -9456,8 +9541,8 @@
       "name": "麺屋 遊助",
       "address": "埼玉県越谷市大字袋山１２１６－５",
       "permitType": "飲食店営業",
-      "permitDate": "2020-08-18",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-29",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-07b81a19f45d84",
@@ -10264,8 +10349,8 @@
       "name": "中華料理 鳳林",
       "address": "埼玉県越谷市大成町１－２１３１",
       "permitType": "飲食店営業",
-      "permitDate": "2020-06-11",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-13",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-b0cec3a33ad06e",
@@ -10560,8 +10645,8 @@
       "name": "ひだまり",
       "address": "埼玉県越谷市大沢２－８－２９",
       "permitType": "飲食店営業",
-      "permitDate": "2020-08-17",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-16",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-ceb548645d3bdd",
@@ -11068,6 +11153,14 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-5539416dd6407c",
+      "name": "Ｃａｆｅ １９",
+      "address": "埼玉県越谷市大間野町３－５６－２",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-14",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-b64bde152bab9d",
       "name": "越谷天然温泉 ゆの華",
       "address": "埼玉県越谷市大間野町３－６１－１",
@@ -11154,6 +11247,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2023-09-29",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-6ad87916718b9c",
+      "name": "ＥＶＥＲＥＳＴ ＦＬＡＶＯＵＲＳ 越谷店",
+      "address": "埼玉県越谷市宮本町１－１４８－１ 越谷スカイマンション１１２",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-13",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-ab322665e0f6c9",
@@ -11378,6 +11479,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2021-02-08",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-97a74be982d7d2",
+      "name": "Ｋａｌｕａ Ｄｏｇ",
+      "address": "埼玉県越谷市川柳町１－５９３－９",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-10",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-716c27990e3c86",
@@ -12392,8 +12501,8 @@
       "name": "ｎｏｚｏｍｉこしがや",
       "address": "埼玉県越谷市東大沢１－１７－２",
       "permitType": "飲食店営業",
-      "permitDate": "2020-07-13",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-30",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-ae03b2d2ec9be4",
@@ -12772,12 +12881,20 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-52c8808863b175",
+      "name": "Ｗｅｄｇｅｖａｃｏ 喫茶カズン",
+      "address": "埼玉県越谷市東越谷１－５－１７ 共生建設第２ビル２階",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-08",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-465dcdeab3d10d",
       "name": "焼肉レストラン やまと",
       "address": "埼玉県越谷市東越谷１－５－２",
       "permitType": "飲食店営業",
-      "permitDate": "2020-06-29",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-09",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-88e26f7dbf6499",
@@ -13352,16 +13469,16 @@
       "name": "美松",
       "address": "埼玉県越谷市流通団地３－２－１ 越谷市場内",
       "permitType": "飲食店営業",
-      "permitDate": "2020-07-30",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-30",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-38f2b51100cb0f",
       "name": "割烹 博多",
       "address": "埼玉県越谷市瓦曽根１－１－１３",
       "permitType": "飲食店営業",
-      "permitDate": "2020-06-18",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-09",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-a32e8032a92ce0",
@@ -13380,6 +13497,14 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-de72be61c42220",
+      "name": "ちょいツマＢａｒ ＬＩＥＮ",
+      "address": "埼玉県越谷市瓦曽根１－１９－２４",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-02",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-d803d4fddae470",
       "name": "夢う美ん",
       "address": "埼玉県越谷市瓦曽根１－１９－２４ 新六店舗Ｎｏ３",
@@ -13392,8 +13517,8 @@
       "name": "居酒屋 風",
       "address": "埼玉県越谷市瓦曽根１－２－３２",
       "permitType": "飲食店営業",
-      "permitDate": "2020-01-20",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-10",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-55473e80850990",
@@ -13680,8 +13805,8 @@
       "name": "お好み焼 三喜",
       "address": "埼玉県越谷市相模町５－３８５－４",
       "permitType": "飲食店営業",
-      "permitDate": "2020-01-20",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-15",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-d60b3274361230",
@@ -13992,8 +14117,8 @@
       "name": "有料老人ホーム アペックス越谷Ａ棟",
       "address": "埼玉県越谷市花田１－３５－１４",
       "permitType": "飲食店営業",
-      "permitDate": "2020-07-01",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-10",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-58afc19e0e68c9",
@@ -14504,8 +14629,8 @@
       "name": "キャッツ",
       "address": "埼玉県越谷市蒲生寿町１７－３１",
       "permitType": "飲食店営業",
-      "permitDate": "2020-07-10",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-31",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-dd7e2421a1cf19",
@@ -15292,6 +15417,14 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-99c42ef5465c8b",
+      "name": "越谷 ホルモン",
+      "address": "埼玉県越谷市蒲生茜町１８－３ マエムラビル１階",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-09",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-81650e7f82a557",
       "name": "スーパーヤオミ 蒲生店",
       "address": "埼玉県越谷市蒲生茜町１９－１４",
@@ -15400,8 +15533,8 @@
       "name": "ＲＡＢＥＹＡ ＨＡＬＡＬ ＦＯＯＤＳ ＡＮＤ ＲＥＳＴＡＵＲＡＮＴ",
       "address": "埼玉県越谷市蒲生茜町２－１１",
       "permitType": "飲食店営業",
-      "permitDate": "2020-02-18",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-14",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-39a22e6421b82c",
@@ -15608,8 +15741,8 @@
       "name": "ヤオコー 越谷蒲生店（惣菜・寿司）",
       "address": "埼玉県越谷市蒲生茜町２５－１０",
       "permitType": "飲食店営業",
-      "permitDate": "2020-06-26",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-02",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-d61583853a1036",
@@ -15650,6 +15783,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2021-08-12",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-2e204e2d20ebd7",
+      "name": "ヨリミチ",
+      "address": "埼玉県越谷市蒲生茜町２９－９ クリーンウッド西号棟",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-14",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-2e176a2fea041d",
@@ -16028,6 +16169,14 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-d5ac408a71a4bf",
+      "name": "花いち飲兵衛",
+      "address": "埼玉県越谷市袋山１４３１－１４",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-17",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-aa3725aac44eb5",
       "name": "ナイトラウンジ ジュリアーノ",
       "address": "埼玉県越谷市袋山１４３１－９",
@@ -16192,8 +16341,8 @@
       "name": "万世越谷店",
       "address": "埼玉県越谷市谷中町２－２８４－１",
       "permitType": "飲食店営業",
-      "permitDate": "2020-07-10",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-31",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-042ecb95ea119b",
@@ -16464,8 +16613,8 @@
       "name": "ＦＩ－ＫＡ",
       "address": "埼玉県越谷市赤山町１－１１２ 松翠マンション１０３",
       "permitType": "飲食店営業",
-      "permitDate": "2020-07-08",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-08",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-9295c0b2b3beb2",
@@ -16618,6 +16767,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2020-04-10",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-9b3fdc310ee940",
+      "name": "浜育ち",
+      "address": "埼玉県越谷市赤山町１－２９２",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-30",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-140a4fd125ea67",
@@ -16928,8 +17085,8 @@
       "name": "ライブラリ越谷",
       "address": "埼玉県越谷市赤山町２－９２－１",
       "permitType": "飲食店営業",
-      "permitDate": "2020-07-28",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-24",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-d1f55248bf46c3",
@@ -17432,8 +17589,8 @@
       "name": "ＨＥＡＬＴＨＹ ＭＡＮＩＡ",
       "address": "埼玉県越谷市越ヶ谷１－１３－１",
       "permitType": "飲食店営業",
-      "permitDate": "2020-07-02",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-15",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-49cd74369b1f85",
@@ -18180,6 +18337,14 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-e596da2aa3f1ae",
+      "name": "だるまの休日。（屋台）",
+      "address": "市内一円",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-09",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-b4ab9279c5d90f",
       "name": "だんご屋 湊",
       "address": "市内一円",
@@ -18256,8 +18421,8 @@
       "name": "べあーずはうす",
       "address": "市内一円",
       "permitType": "飲食店営業",
-      "permitDate": "2022-07-05",
-      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+      "permitDate": "2026-07-03",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-d833603caa5729",
@@ -18756,6 +18921,14 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-4b382e5b4b8824",
+      "name": "ファミリーキッチン",
+      "address": "市内一円",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-23",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-056263ff0a7d6c",
       "name": "フォーティーフォー",
       "address": "市内一円",
@@ -18770,6 +18943,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2025-06-18",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-fd09dc2922752d",
+      "name": "フードニア",
+      "address": "市内一円",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-16",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-856c5e4c39d085",
@@ -19052,12 +19233,28 @@
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
     },
     {
+      "id": "official-5bde2e7780c049",
+      "name": "家庭料理の店 もんて（屋台）",
+      "address": "市内一円",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-09",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
+    },
+    {
       "id": "official-1c2361c3d7664e",
       "name": "小林企画",
       "address": "市内一円",
       "permitType": "飲食店営業",
       "permitDate": "2021-11-18",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-e55d35f8276ac9",
+      "name": "巴屋（屋台）",
+      "address": "市内一円",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-09",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-096b7cdf329605",
@@ -19106,6 +19303,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2021-07-21",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-cd02f139baab5a",
+      "name": "東武ストア 越谷店",
+      "address": "市内一円",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-08",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-9f7358b9c7f6db",
@@ -19266,6 +19471,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2025-06-04",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-69d6d7f75e2a4a",
+      "name": "読売センター新越谷",
+      "address": "市内一円",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-09",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-8e8c99151592a6",
@@ -19450,6 +19663,14 @@
       "permitType": "飲食店営業",
       "permitDate": "2025-03-21",
       "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.3.31koukai.xls"
+    },
+    {
+      "id": "official-954355b749a244",
+      "name": "Ａ・Ｆ・ＯＮＥフードサービス",
+      "address": "市内一円",
+      "permitType": "飲食店営業",
+      "permitDate": "2026-07-13",
+      "sourceUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/hokenjo/shokuhin/files/r8.july.syokuhin.xls"
     },
     {
       "id": "official-5e2f0d5a06d71b",
