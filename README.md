@@ -51,7 +51,7 @@
 
 現在は TOP ページに Hits の公開カウンターバッジを表示し、「今日 / 累計」のアクセス数を確認できます。
 
-将来は `cloudflare-counter/` に用意した Cloudflare Worker + D1 構成へ移行可能です。自前方式に切り替える場合は `assets/js/config.js` に Worker URL を設定し、必要に応じて `visitor-counter.js` を有効化します。
+飲食店情報は GitHub Pages 上の静的 JSON を使用し、検索・絞り込み・集計はブラウザ内で実行します。
 
 
 ## セキュリティ方針

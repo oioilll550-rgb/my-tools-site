@@ -10,14 +10,10 @@ document.addEventListener("DOMContentLoaded", async () => {
   if (!list || !search || !category || !confidence || !sort || !more) return;
 
   const PAGE = 50;
-  const config = window.BENRI_CONFIG || {};
-  const apiBase = String(config.facilityApiUrl || "").replace(/\/$/, "");
   const jsonUrl = list.dataset.dataUrl;
   let all = [];
   let filtered = [];
   let shown = 0;
-  let nextOffset = 0;
-  let loading = false;
   let debounceTimer = 0;
   const initialParams = new URLSearchParams(location.search);
   const uncategorizedOnly = initialParams.get("uncategorized") === "1";
@@ -101,62 +97,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     list.appendChild(article);
   }
 
-  async function loadApiPage(reset) {
-    if (loading) return;
-    loading = true;
-    more.disabled = true;
-    try {
-      if (reset) {
-        list.innerHTML = "";
-        nextOffset = 0;
-      }
-      const params = new URLSearchParams({
-        municipality_code: "112224",
-        type: "restaurant",
-        limit: String(PAGE),
-        offset: String(nextOffset),
-        sort: sort.value,
-      });
-      const q = search.value.trim();
-      if (q) params.set("q", q);
-      if (category.value) params.set("category", category.value);
-      if (confidence.value) params.set("confidence", confidence.value);
-      if (uncategorizedOnly) params.set("uncategorized", "1");
-
-      const res = await fetch(apiBase + "/api/facilities?" + params.toString());
-      if (!res.ok) throw new Error("api request failed");
-      const data = await res.json();
-      const items = Array.isArray(data.items) ? data.items : [];
-      items.forEach(createCard);
-      nextOffset = data.nextOffset == null ? nextOffset + items.length : data.nextOffset;
-      more.hidden = !data.hasMore;
-      if (status) {
-        status.textContent = nextOffset.toLocaleString("ja-JP") + "件表示" +
-          (data.hasMore ? "（続きがあります）" : "");
-      }
-      if (!items.length && reset) {
-        list.innerHTML = '<p class="notice">条件に一致する店舗がありません。</p>';
-      }
-    } catch (_) {
-      if (reset) {
-        await loadJson();
-      }
-    } finally {
-      loading = false;
-      more.disabled = false;
-    }
-  }
-
-  async function loadApiStats() {
-    if (!apiBase || !count) return;
-    try {
-      const res = await fetch(apiBase + "/api/stats?municipality_code=112224&type=restaurant");
-      if (!res.ok) return;
-      const data = await res.json();
-      count.textContent = Number(data.count || 0).toLocaleString("ja-JP") + "件";
-    } catch (_) {}
-  }
-
   function applyJsonFilters() {
     const q = normalize(search.value);
     const cat = category.value;
@@ -182,7 +122,10 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (sort.value === "permit_date_asc") filtered.sort(byDate);
     else if (sort.value === "name_asc") filtered.sort(byName);
     else if (sort.value === "name_desc") filtered.sort((a, b) => -byName(a, b));
-    else filtered.sort((a, b) => -byDate(a, b));
+    else filtered.sort((a, b) => {
+      if (!a.permitDate || !b.permitDate) return byDate(a, b);
+      return String(b.permitDate).localeCompare(String(a.permitDate)) || byName(a, b);
+    });
 
     list.innerHTML = "";
     shown = 0;
@@ -209,27 +152,14 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (!res.ok) throw new Error("data request failed");
     const data = await res.json();
     all = Array.isArray(data.restaurants) ? data.restaurants : [];
-    filtered = all;
     if (count) count.textContent = (data.count || all.length).toLocaleString("ja-JP") + "件";
-    list.innerHTML = "";
-    shown = 0;
-    renderJsonMore();
+    applyJsonFilters();
   }
 
-  async function refresh() {
-    if (apiBase) {
-      await loadApiPage(true);
-    } else {
-      applyJsonFilters();
-    }
-  }
+  function refresh() { applyJsonFilters(); }
 
   try {
-    if (apiBase) {
-      await Promise.all([loadApiPage(true), loadApiStats()]);
-    } else {
-      await loadJson();
-    }
+    await loadJson();
   } catch (_) {
     list.innerHTML = '<p class="notice">店舗データを取得できませんでした。時間をおいて再度ご確認ください。</p>';
     more.hidden = true;
@@ -243,7 +173,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   confidence.addEventListener("change", refresh);
   sort.addEventListener("change", refresh);
   more.addEventListener("click", () => {
-    if (apiBase) loadApiPage(false);
-    else renderJsonMore();
+    renderJsonMore();
   });
 });

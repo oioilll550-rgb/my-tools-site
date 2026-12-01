@@ -5,8 +5,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   const holder = list || openings || document.querySelector("[data-category-count]");
   if (!holder) return;
 
-  const config = window.BENRI_CONFIG || {};
-  const apiBase = String(config.facilityApiUrl || "").replace(/\/$/, "");
   const publicDataUrl = "../../../assets/data/restaurants-koshigaya-public.json";
   const url =
     (list && publicDataUrl) ||
@@ -101,42 +99,15 @@ document.addEventListener("DOMContentLoaded", async () => {
     return a;
   }
 
-  async function loadDbStats() {
+  async function loadJsonStats() {
     try {
-      if (apiBase) {
-        const res = await fetch(
-          apiBase + "/api/stats?municipality_code=112224&type=restaurant&group=category",
-          {cache: "no-store"}
-        );
-        if (!res.ok) throw new Error("stats api");
-        const data = await res.json();
-
-        const totalText = Number(data.total || 0).toLocaleString("ja-JP");
-        if (count) count.textContent = totalText + "店舗DB収録";
-        document.querySelectorAll("[data-total-restaurant-count]").forEach((node) => {
-          node.textContent = totalText;
-        });
-        document.querySelectorAll("[data-category-count]").forEach((node) => {
-          const tag = node.dataset.categoryCount;
-          node.textContent = Number((data.counts || {})[tag] || 0).toLocaleString("ja-JP");
-        });
-        const uncategorized = Number(data.uncategorized || 0);
-        document.querySelectorAll("[data-uncategorized-count]").forEach((node) => {
-          node.textContent = uncategorized.toLocaleString("ja-JP");
-        });
-        document.querySelectorAll(".restaurant-uncategorized-row").forEach((row) => {
-          row.hidden = uncategorized === 0;
-        });
-        return true;
-      }
-
       const res = await fetch(publicDataUrl, {cache: "no-store"});
       if (!res.ok) throw new Error("public json stats");
       const data = await res.json();
       const restaurants = Array.isArray(data.restaurants) ? data.restaurants : [];
       const totalText = restaurants.length.toLocaleString("ja-JP");
 
-      if (count) count.textContent = totalText + "店舗DB収録";
+      if (count) count.textContent = totalText + "店舗掲載";
       document.querySelectorAll("[data-total-restaurant-count]").forEach((node) => {
         node.textContent = totalText;
       });
@@ -158,60 +129,15 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
   }
 
-  async function loadCategoryFromDb(tag) {
-    if (!apiBase || !list || !tag) return false;
-    let offset = 0;
-    const limit = 100;
-    let moreButton = null;
-
-    async function loadNext() {
-      const params = new URLSearchParams({
-        municipality_code: "112224",
-        type: "restaurant",
-        category: tag,
-        sort: "name_asc",
-        limit: String(limit),
-        offset: String(offset),
-      });
-      const res = await fetch(apiBase + "/api/facilities?" + params.toString(), {cache: "no-store"});
-      if (!res.ok) throw new Error("category api");
-      const data = await res.json();
-      const items = Array.isArray(data.items) ? data.items : [];
-      items.forEach((restaurant) => list.appendChild(createRestaurantCard(restaurant)));
-      offset += items.length;
-
-      if (moreButton) moreButton.remove();
-      moreButton = null;
-      if (data.hasMore) {
-        moreButton = document.createElement("button");
-        moreButton.type = "button";
-        moreButton.textContent = "さらに100件表示";
-        moreButton.addEventListener("click", loadNext);
-        const wrap = document.createElement("div");
-        wrap.className = "buttons restaurant-category-more";
-        wrap.appendChild(moreButton);
-        list.after(wrap);
-        moreButton.addEventListener("click", () => wrap.remove(), {once:true});
-      }
-    }
-
-    list.innerHTML = "";
-    await loadNext();
-    if (!list.children.length) {
-      list.innerHTML = '<p class="notice">現在、この分類に該当する店舗はありません。</p>';
-    }
-    return true;
-  }
-
   try {
     const response = await fetch(url, { cache: "no-store" });
     if (!response.ok) throw new Error("restaurant data request failed");
     const data = await response.json();
     const restaurants = Array.isArray(data.restaurants) ? data.restaurants : [];
 
-    const dbStatsLoaded = await loadDbStats();
-    if (count && !dbStatsLoaded) count.textContent = restaurants.length + "店舗掲載";
-    if (!dbStatsLoaded) {
+    const jsonStatsLoaded = await loadJsonStats();
+    if (count && !jsonStatsLoaded) count.textContent = restaurants.length + "店舗掲載";
+    if (!jsonStatsLoaded) {
       document.querySelectorAll("[data-total-restaurant-count]").forEach((node) => {
         node.textContent = String(restaurants.length);
       });
@@ -243,7 +169,6 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     if (list) {
       const tag = list.dataset.category;
-      if (await loadCategoryFromDb(tag)) return;
 
       const matched = restaurants
         .filter((restaurant) => (restaurant.tags || []).includes(tag))
