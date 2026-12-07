@@ -1,8 +1,8 @@
 {
   "area": "越谷市",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-07",
   "purpose": "新規OPEN候補の軽量自動探索。候補は確認前のため、そのまま本番店舗一覧には掲載しない。",
-  "candidateCount": 37,
+  "candidateCount": 38,
   "sourceCount": 3,
   "candidates": [
     {
@@ -223,6 +223,17 @@
       "sourceName": "イオンレイクタウンmori NEW SHOP",
       "sourceUrl": "https://www.aeon-laketown.jp/mori/special/newshop/",
       "discoveredAt": "2026-09-27",
+      "status": "candidate"
+    },
+    {
+      "id": "233edd79c753e62d",
+      "name": "福楽 麻辣湯",
+      "headline": "【越谷市】大袋駅西口に「福楽 麻辣湯」がオープンしました。半額セールが開催中！",
+      "openingDateHint": "",
+      "sourceId": "goguynet-koshigaya-openclose",
+      "sourceName": "号外NET 越谷市 開店/閉店",
+      "sourceUrl": "https://koshigaya.goguynet.jp/2026/12/06/fukurakumalatang/",
+      "discoveredAt": "2026-12-07",
       "status": "candidate"
     },
     {
