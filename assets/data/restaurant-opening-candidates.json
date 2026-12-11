@@ -1,8 +1,8 @@
 {
   "area": "越谷市",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-11",
   "purpose": "新規OPEN候補の軽量自動探索。候補は確認前のため、そのまま本番店舗一覧には掲載しない。",
-  "candidateCount": 38,
+  "candidateCount": 39,
   "sourceCount": 3,
   "candidates": [
     {
@@ -223,6 +223,17 @@
       "sourceName": "イオンレイクタウンmori NEW SHOP",
       "sourceUrl": "https://www.aeon-laketown.jp/mori/special/newshop/",
       "discoveredAt": "2026-09-27",
+      "status": "candidate"
+    },
+    {
+      "id": "9c18b71703c14a8d",
+      "name": "呑み喰い処 でん",
+      "headline": "【越谷市】越谷駅西口、かきバル跡地に「呑み喰い処 でん」がオープンしました",
+      "openingDateHint": "",
+      "sourceId": "goguynet-koshigaya-openclose",
+      "sourceName": "号外NET 越谷市 開店/閉店",
+      "sourceUrl": "https://koshigaya.goguynet.jp/2026/12/11/den/",
+      "discoveredAt": "2026-12-11",
       "status": "candidate"
     },
     {
